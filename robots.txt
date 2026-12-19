@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blogmsite.github.io/uae-vat-e-invoicing-helper/sitemap.xml
